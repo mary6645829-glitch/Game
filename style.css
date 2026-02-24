@@ -1,0 +1,118 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    outline: none;
+}
+
+ul {
+    list-style: none;
+}
+
+body,
+html {
+    overflow: hidden;
+}
+
+#game {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    background: url('images/flow.jpg');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+.game_inner {
+    display: flex;
+    align-items: stretch;
+    height: 100%;
+}
+
+.game_hallway_left,
+.game_hallway_right {
+    min-width: 200px;
+    max-width: 200px;
+}
+
+.game_box {
+    flex: auto;
+    background: rgba(255, 0, 0, 0.5);
+    height: calc(100% - 130px);
+    align-self: flex-end;
+    display: grid;
+    grid-template-columns: repeat(9, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 5px;
+}
+
+.game_hallway_right {
+    min-width: 470px;
+    max-width: 470px;
+}
+
+.game_field {
+    background: lightgray;
+    border-radius: 12px;
+}
+
+.tools {
+    position: absolute;
+    top: 10px;
+    height: 50px;
+    left: 200px;
+    background: burlywood;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    gap: 20px;
+    border-radius: 12px;
+}
+
+.count_sun_inner {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.count_sun_inner>img {
+    width: 30px;
+}
+
+.count_sun {
+    font-size: 20px;
+}
+
+.tool {
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.tool > img{
+    width: 40px;
+    height: 40px;
+}
+
+.music-btn {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1000; /* Чтобы кнопка была поверх всех элементов */
+    padding: 10px;
+    cursor: pointer;
+}

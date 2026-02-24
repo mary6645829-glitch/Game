@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Игра: Plants vs Zombie</title>
+</head>
+
+<body>
+
+    <div id="game">
+        <div class="tools">
+            <div class="count_sun_inner">
+                <img src="icons/sun.jpg" alt="">
+                <div class="count_sun">999</div>
+            </div>
+            <button class="tool">
+                <img src="icons/tool-podsolnuh.jpg" alt="">
+            </button>
+        </div>
+        <div class="game_inner">
+            <div class="game_hallway_left"></div>
+            <div class="game_box"></div>
+            <div class="game_hallway_right"></div>
+        </div>
+        <button id="musicToggle" class="music-btn">🔊 Вкл</button>
+        <audio id="bgMusic" src="music/Cuckoo Clock - Quincas Moreira.mp3" loop></audio>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+
+</html>
